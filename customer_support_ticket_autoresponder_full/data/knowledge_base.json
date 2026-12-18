@@ -1,0 +1,72 @@
+[
+  {
+    "id": "KB001",
+    "category": "shipping",
+    "title": "Shipping status",
+    "content": "Standard shipping usually takes 3 to 5 business days after the order has been dispatched. Tracking details are sent by email when available.",
+    "source": "Shipping FAQ"
+  },
+  {
+    "id": "KB002",
+    "category": "payment",
+    "title": "Pending payment",
+    "content": "If a payment is pending, allow up to 30 minutes for confirmation. If the status remains pending, contact support with the order ID. Do not place a second order unless support confirms it is needed.",
+    "source": "Payment Policy"
+  },
+  {
+    "id": "KB003",
+    "category": "returns",
+    "title": "Return window",
+    "content": "Eligible unused items can be returned within 30 days of delivery. The item must meet the conditions in the return policy. Some product categories may be excluded.",
+    "source": "Returns Policy"
+  },
+  {
+    "id": "KB004",
+    "category": "refunds",
+    "title": "Refund processing time",
+    "content": "After a return is approved, refunds are typically processed within 5 to 10 business days. The time for the funds to appear depends on the payment provider.",
+    "source": "Refund Policy"
+  },
+  {
+    "id": "KB005",
+    "category": "account",
+    "title": "Reset password",
+    "content": "To reset a password, choose Forgot password on the sign-in page and follow the secure link sent to the account email address. Support should never ask for the user's password.",
+    "source": "Account Help"
+  },
+  {
+    "id": "KB006",
+    "category": "orders",
+    "title": "Change an order",
+    "content": "Order changes may be possible before dispatch. Contact support with the order ID as soon as possible. Changes cannot be guaranteed after dispatch.",
+    "source": "Order Policy"
+  },
+  {
+    "id": "KB007",
+    "category": "cancellation",
+    "title": "Cancel an order",
+    "content": "An order may be cancellable before dispatch. Contact support with the order ID. If the order has already shipped, the standard return policy may apply.",
+    "source": "Cancellation Policy"
+  },
+  {
+    "id": "KB008",
+    "category": "technical",
+    "title": "Website checkout issue",
+    "content": "If checkout fails, refresh the page, check the connection, and try again once. If the issue continues, contact support and include the error message. Do not share card details or passwords.",
+    "source": "Technical Support FAQ"
+  },
+  {
+    "id": "KB009",
+    "category": "account",
+    "title": "Update account email",
+    "content": "For account email changes, use account settings if available or contact support for identity verification. Never send passwords or full payment card details in a support message.",
+    "source": "Account Help"
+  },
+  {
+    "id": "KB010",
+    "category": "shipping",
+    "title": "Missing tracking link",
+    "content": "Tracking information may not be available until the carrier scans the parcel. Check the dispatch email first. If no tracking details arrive within one business day of dispatch, contact support with the order ID.",
+    "source": "Shipping FAQ"
+  }
+]

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Support AI</title><link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><div><div class="eyebrow">AI CUSTOMER OPERATIONS</div><h1>Support Ticket Auto-Responder</h1><p>Classify customer issues, retrieve trusted knowledge, and draft a response for human review.</p></div><span class="status"><i></i> System ready</span></header>
+<main>
+<section class="panel">
+<h2>Submit a customer ticket</h2>
+<form id="ticketForm">
+<label for="message">Customer message</label>
+<textarea id="message" required minlength="3" placeholder="Example: I paid for my order but payment is still pending."></textarea>
+<label for="email">Customer email (optional)</label>
+<input id="email" type="email" placeholder="customer@example.com">
+<button type="submit">Analyze ticket <span>→</span></button>
+</form>
+<div id="error" class="error hidden"></div>
+</section>
+<section id="result" class="panel hidden">
+<div class="result-head"><h2>Analysis result</h2><span id="mode" class="pill"></span></div>
+<div class="metrics"><div><small>Category</small><strong id="category">—</strong></div><div><small>Classifier score</small><strong id="confidence">—</strong></div><div><small>Status</small><strong>Pending review</strong></div></div>
+<h3>Suggested reply</h3><div id="reply" class="reply"></div>
+<h3>Retrieved sources</h3><div id="sources" class="sources"></div>
+<div class="actions"><button class="secondary" id="approve">Mark approved</button><button class="secondary" id="escalate">Escalate to human</button></div>
+<p class="hint">This prototype does not send messages to customers. A human must review every draft.</p>
+</section>
+<section class="panel">
+<div class="result-head"><h2>Recent tickets</h2><button class="secondary small" id="refresh">Refresh</button></div>
+<div id="tickets" class="ticket-list"><p class="muted">Loading tickets…</p></div>
+</section>
+<section class="panel">
+<h2>Knowledge search</h2>
+<form id="searchForm" class="search-form"><input id="query" placeholder="Search shipping, refunds, password reset…" required><button type="submit">Search</button></form>
+<div id="searchResults" class="sources"></div>
+</section>
+</main>
+<footer>Graduation project prototype · RAG & LLM · Human review required</footer>
+<script src="/static/app.js"></script>
+</body></html>
